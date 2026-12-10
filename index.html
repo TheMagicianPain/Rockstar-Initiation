@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#070b0d">
-<title>The Rockstar Initiation — Stop Imagining. Start Embodying.</title>
+<title>Rockstar — Stop Imagining. Start Expressing.</title>
 
 <style>
 :root {
@@ -90,6 +90,8 @@ a { color: inherit; }
   justify-content: center;
 }
 
+/* ROCKSTAR SIGIL */
+
 .rockstar-star {
   display: inline-block;
   width: 1em;
@@ -135,10 +137,12 @@ a { color: inherit; }
     background-position:
       0% 0%, 20% 10%, 100% 30%, 0% 50%;
   }
+
   50% {
     background-position:
       100% 85%, 80% 90%, 0% 65%, 100% 50%;
   }
+
   100% {
     background-position:
       0% 0%, 20% 10%, 100% 30%, 0% 50%;
@@ -148,6 +152,7 @@ a { color: inherit; }
 .rockstar-star,
 .diamond-word {
   background-color: #d4af37;
+
   background-image:
     radial-gradient(
       circle at center,
@@ -177,11 +182,13 @@ a { color: inherit; }
       #f9df78 70%,
       #926a22
     );
+
   background-size:
     19px 23px,
     31px 29px,
     9px 9px,
     220% 100%;
+
   animation: diamondGlint 9s ease-in-out infinite;
 }
 
@@ -248,11 +255,13 @@ h1, h2, h3 {
   text-align: center;
   min-height: 60px;
   padding: 16px 34px;
+
   background: linear-gradient(
     110deg,
     var(--teal),
     var(--bright)
   );
+
   border: 1px solid #4be0c4;
   color: #041613;
   text-decoration: none;
@@ -303,6 +312,7 @@ h1, h2, h3 {
   background: var(--gold);
   width: 18px;
   height: 18px;
+
   clip-path: polygon(
     50% 1%, 57.27% 32.45%,
     84.65% 15.35%, 67.55% 42.73%,
@@ -313,6 +323,7 @@ h1, h2, h3 {
     1% 50%, 32.45% 42.73%,
     15.35% 15.35%, 42.73% 32.45%
   );
+
   z-index: 1;
   pointer-events: none;
 }
@@ -327,7 +338,7 @@ h1, h2, h3 {
   right: 24px;
 }
 
-/* NEXT SECTION ARROW */
+/* CONTINUE ARROW */
 
 .next-arrow {
   margin: 32px auto 0;
@@ -434,48 +445,7 @@ section .intro {
   font-style: normal;
 }
 
-/* FIVE STAGES */
-
-.stages {
-  display: grid;
-  gap: 12px;
-}
-
-.stage {
-  display: grid;
-  grid-template-columns: 75px 1fr;
-  gap: 18px;
-  border: 1px solid var(--border);
-  padding: 24px;
-  background: var(--panel2);
-}
-
-.roman {
-  font-family: Georgia, serif;
-  font-size: 33px;
-  color: var(--bright);
-}
-
-.stage h3 {
-  font-size: 27px;
-  margin: 0 0 5px;
-}
-
-.stage p {
-  margin: 0;
-  color: var(--muted);
-}
-
-.tag {
-  display: inline-block;
-  margin-top: 12px;
-  font-size: 11px;
-  letter-spacing: .09em;
-  color: var(--gold);
-  text-transform: uppercase;
-}
-
-/* VALUE STACK */
+/* INVITATION */
 
 .stack {
   border: 1px solid #416b63;
@@ -504,23 +474,20 @@ section .intro {
 
 .stack-row b { display: block; }
 
-.stack-row span {
-  font-size: 13px;
+/* YOUR GUIDE */
+
+.guide {
+  max-width: 690px;
+  margin: auto;
   color: var(--muted);
+  text-align: center;
 }
 
-.pill {
-  border: 1px solid #47675e;
-  display: inline-block;
-  padding: 8px 17px;
+.guide strong {
   color: var(--gold);
-  font-size: 11px;
-  letter-spacing: .17em;
-  text-transform: uppercase;
-  margin-bottom: 16px;
 }
 
-/* TIMELINE */
+/* DISCOVERY CALL */
 
 .steps {
   display: grid;
@@ -579,17 +546,33 @@ details p {
   margin: 10px 0 0;
 }
 
-/* FOOTER */
+/* FINAL CTA */
 
 .end {
   text-align: center;
   padding: 105px 0;
+
   background: radial-gradient(
     ellipse at center,
     #0d948820,
     transparent 65%
   );
 }
+
+.end h2 {
+  font-size: clamp(42px, 7vw, 76px);
+  line-height: 1.04;
+  letter-spacing: -.04em;
+  margin: 16px auto 24px;
+}
+
+.end .intro {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  color: var(--muted);
+}
+
+/* FOOTER */
 
 footer {
   text-align: center;
@@ -613,21 +596,17 @@ footer strong { color: #c7ddd5; }
     grid-template-columns: 1fr;
   }
 
-  .stage {
-    grid-template-columns: 45px 1fr;
-    gap: 10px;
-    padding: 18px;
+  .video {
+    margin-top: 32px;
   }
-
-  .roman { font-size: 24px; }
-  .stage h3 { font-size: 23px; }
-  .video { margin-top: 32px; }
 
   .wrap {
     width: min(100% - 30px, 940px);
   }
 
-  section { padding: 65px 0; }
+  section {
+    padding: 65px 0;
+  }
 
   .cta {
     width: 100%;
@@ -642,7 +621,7 @@ footer strong { color: #c7ddd5; }
 <header class="top">
   <div class="brand">
     <span class="rockstar-star"></span>
-    THE <span class="diamond-word">ROCKSTAR</span> INITIATION
+    <span class="diamond-word">ROCKSTAR</span>
     <span class="rockstar-star"></span>
   </div>
 </header>
@@ -658,33 +637,30 @@ footer strong { color: #c7ddd5; }
   </div>
 
   <div class="eyebrow">
-    A private 30-day persona embodiment experience
+    Subconscious reprogramming for creative individuals
   </div>
 
   <h1>
     Stop Imagining.<br>
-    <em>Start Embodying.</em>
+    <em>Start Expressing.</em>
   </h1>
 
   <p class="lead">
-    You already know who you want to be.
-    It's time to let the world see them.
+    You know you have something unique to share with the world.
+    So why do you keep getting in your own way?
   </p>
 
   <p class="sub">
-    Turn the persona you envision into the way you dress,
-    move, carry yourself, and show up.
-
-    In 30 days, build your expression and make a deliberate
-    public debut—with personalized guidance along the way.
+    Break through the subconscious barriers between
+    who you are and what you express.
   </p>
 
-  <!-- UPDATED VSL -->
+  <!-- VSL -->
 
   <div class="video">
     <iframe
       src="https://www.youtube-nocookie.com/embed/cxJFFAkcXx8"
-      title="The Rockstar Initiation — Video Presentation"
+      title="Rockstar — Video Presentation"
       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
       referrerpolicy="strict-origin-when-cross-origin"
       loading="lazy"
@@ -699,7 +675,7 @@ footer strong { color: #c7ddd5; }
 
 </div>
 
-<!-- THE TURNING POINT -->
+<!-- THE PROBLEM -->
 
 <section id="turning-point">
   <div class="wrap">
@@ -708,469 +684,385 @@ footer strong { color: #c7ddd5; }
       <a class="cta" data-apply href="#">
         Book a Discovery Call ↗
       </a>
+
       <p class="micro">
-        Complimentary discovery call · Private 30-day experience
+        Complimentary · Private · Personalized
       </p>
     </div>
 
     <div class="eyebrow center">
-      The gap between vision and expression
+      The Invisible Wall
     </div>
 
     <h2>
-      You can picture your next persona.
-      <span class="accent">So why aren't you living it?</span>
+      You have the vision.<br>
+      <span class="accent">
+        Something keeps stopping you.
+      </span>
     </h2>
 
     <p class="intro">
-      You know the look. You know the presence.
-
-      Maybe you have the outfits saved, the references collected,
-      and an entire version of yourself you can imagine vividly.
-
-      But when it is time to be seen, you fall back into
-      what feels familiar.
+      You know what you want to create and who you want to be.
+      But when it's time to express yourself, you hold back.
     </p>
 
     <div class="grid">
 
       <div class="card">
-        <div class="num">01 / THE VISION</div>
-        <h3>You already see who you could be.</h3>
+        <div class="num">01 / CREATIVE INHIBITION</div>
+
+        <h3>You imagine more than you create.</h3>
+
         <p>
-          The clothes, attitude, presence, and aesthetic are already
-          clear in your mind. The challenge is bringing them into
-          ordinary life.
+          Your best ideas remain unfinished
+          or never leave your mind.
         </p>
       </div>
 
       <div class="card">
-        <div class="num">02 / THE HESITATION</div>
-        <h3>You keep holding yourself back.</h3>
+        <div class="num">02 / SELF-CENSORSHIP</div>
+
+        <h3>You filter yourself.</h3>
+
         <p>
-          You second-guess the outfit, soften the gesture,
-          or shrink your expression to stay within
-          other people's expectations.
+          You second-guess your style, ideas, and personality
+          because of what others might think.
         </p>
       </div>
 
       <div class="card">
-        <div class="num">03 / THE ENERGY</div>
-        <h3>Your desire has nowhere to go.</h3>
-        <p>
-          Your passion, sensuality, and creative drive are real.
+        <div class="num">03 / SELF-SABOTAGE</div>
 
-          Instead of staying in fantasy, they can become motivation
-          for visible choices and action.
+        <h3>You repeat the same patterns.</h3>
+
+        <p>
+          Unwanted habits and distractions consume energy
+          you want to put into creating.
         </p>
       </div>
 
       <div class="card">
-        <div class="num">04 / THE DEBUT</div>
-        <h3>You are ready to be seen.</h3>
-        <p>
-          Not someday or after everyone approves.
+        <div class="num">04 / MISALIGNMENT</div>
 
-          You want to begin expressing the persona you have imagined,
-          intentionally and in public.
+        <h3>Your work doesn't feel like you.</h3>
+
+        <p>
+          Your career, portfolio, or public persona
+          fails to reflect who you really are.
         </p>
       </div>
 
     </div>
+
+    <p class="statement" style="margin-top:45px">
+      Every time you filter yourself, you risk missing the
+      people and opportunities that would resonate with
+      <em>the real you.</em>
+    </p>
+
   </div>
 </section>
 
-<!-- PHILOSOPHY -->
+<!-- THE MECHANISM -->
 
 <section>
   <div class="wrap">
+
+    <div class="eyebrow center">
+      The Real Problem
+    </div>
+
+    <h2>
+      What if you didn't need
+      <span class="accent">more discipline?</span>
+    </h2>
+
+    <p class="intro">
+      Your conscious ambitions can conflict with subconscious
+      beliefs, habits, and conditioning.
+
+      Through hypnosis and guided subconscious reprogramming,
+      we work with those patterns directly.
+    </p>
+
     <p class="statement">
-      You don't need someone to tell you who to be.
-
-      You need a way to
-      <em>express the person you already know.</em>
+      The goal isn't to force yourself to create.
+      It's to make creating feel
+      <em>natural again.</em>
     </p>
+
   </div>
 </section>
 
-<!-- FIVE STAGES -->
+<!-- WHAT WE CAN WORK ON -->
 
 <section>
   <div class="wrap">
 
-    <div class="eyebrow center">The Method</div>
-
-    <h2>Five stages. One public debut.</h2>
-
-    <p class="intro">
-      A guided process to translate your imagined persona
-      into your physical presence, daily behavior,
-      and creative expression—culminating in a real-world debut.
-    </p>
-
-    <div class="stages">
-
-      <div class="stage">
-        <div class="roman">I</div>
-        <div>
-          <h3>The Fool — Remember</h3>
-          <p>
-            Explore the looks, characters, desires, and forms
-            of expression that have always drawn you in.
-
-            Identify what feels genuinely yours and what
-            you have learned to hide.
-          </p>
-          <span class="tag">
-            Outcome: Your expression origins
-          </span>
-        </div>
-      </div>
-
-      <div class="stage">
-        <div class="roman">II</div>
-        <div>
-          <h3>The Persona — Define</h3>
-          <p>
-            Turn the vision you already have into a clear
-            persona blueprint: personal style, aesthetic references,
-            body language, presence, and how you want to be seen.
-          </p>
-          <span class="tag">
-            Outcome: Your persona and aesthetic blueprint
-          </span>
-        </div>
-      </div>
-
-      <div class="stage">
-        <div class="roman">III</div>
-        <div>
-          <h3>The Programming — Embody</h3>
-          <p>
-            Set three high-leverage changes: one behavior to stop,
-            one to start, and one environment to change.
-
-            Use your drive, desire, and creative energy to put
-            the persona into practice.
-          </p>
-          <span class="tag">
-            Outcome: Your three-change embodiment plan
-          </span>
-        </div>
-      </div>
-
-      <div class="stage">
-        <div class="roman">IV</div>
-        <div>
-          <h3>The Manifesto — Rehearse</h3>
-          <p>
-            Create a personalized guided affirmation and visualization
-            during our first session.
-
-            Revisit the recording daily to rehearse the choices
-            and presence you intend to express.
-          </p>
-          <span class="tag">
-            Outcome: Your daily manifesto recording
-          </span>
-        </div>
-      </div>
-
-      <div class="stage">
-        <div class="roman">V</div>
-        <div>
-          <h3>The Liberation — Debut</h3>
-          <p>
-            In Week 3, carry out a meaningful, high-visibility
-            introduction of your persona—a new look, shoot,
-            performance, public outing, or creative reveal
-            that fits your goals and comfort boundaries.
-          </p>
-          <span class="tag">
-            Outcome: Your planned public debut
-          </span>
-        </div>
-      </div>
-
+    <div class="eyebrow center">
+      The Transformation
     </div>
-  </div>
-</section>
-
-<!-- VALUE STACK -->
-
-<section>
-  <div class="wrap">
-
-    <div class="eyebrow center">What You Receive</div>
 
     <h2>
-      A new persona is more than a mood board.
-      <span class="accent">Make it visible.</span>
+      Change the program.<br>
+      <span class="accent">Change the expression.</span>
     </h2>
 
-    <p class="intro">
-      Private guidance to move beyond imagining your identity
-      and begin expressing it through your look, presence,
-      choices, and a deliberate debut.
-    </p>
+    <div class="grid">
 
-    <div class="stack">
+      <div class="card">
+        <div class="num">01 / CREATIVITY</div>
 
-      <div class="center">
-        <div class="pill">The Complete Experience</div>
-      </div>
+        <h3>Liberate your creativity.</h3>
 
-      <div class="stack-row">
-        <div class="check">✦</div>
-        <div>
-          <b>90-Minute Private Initiation Session</b>
-          <span>
-            Explore the persona you envision, clarify its aesthetic
-            and presence, select your three changes,
-            and record your manifesto together.
-          </span>
-        </div>
-      </div>
-
-      <div class="stack-row">
-        <div class="check">✦</div>
-        <div>
-          <b>Three 30-Minute Private Follow-Ups</b>
-          <span>
-            Weekly feedback to refine the embodiment process,
-            plan your debut, and integrate what you learn.
-          </span>
-        </div>
-      </div>
-
-      <div class="stack-row">
-        <div class="check">✦</div>
-        <div>
-          <b>The Fool's Profile + Persona Blueprint</b>
-          <span>
-            Your expressive origins, chosen archetypes,
-            visual direction, personal style, and physical
-            presence in one practical identity map.
-          </span>
-        </div>
-      </div>
-
-      <div class="stack-row">
-        <div class="check">✦</div>
-        <div>
-          <b>Personalized Manifesto Recording</b>
-          <span>
-            A guided affirmation and visualization recorded
-            for daily mental rehearsal of your chosen persona.
-          </span>
-        </div>
-      </div>
-
-      <div class="stack-row">
-        <div class="check">✦</div>
-        <div>
-          <b>Three High-Leverage Embodiment Changes</b>
-          <span>
-            One thing to stop, one thing to start,
-            and one environmental change that makes
-            your expression easier to practice.
-          </span>
-        </div>
-      </div>
-
-      <div class="stack-row">
-        <div class="check">✦</div>
-        <div>
-          <b>Liberation Debut Plan</b>
-          <span>
-            A concrete Week 3 moment to reveal or express
-            your new persona publicly, at a level that is
-            meaningful and appropriate for you.
-          </span>
-        </div>
-      </div>
-
-      <div class="stack-row">
-        <div class="check">✦</div>
-        <div>
-          <b>30 Days of Direct Private Communication</b>
-          <span>
-            Ongoing asynchronous questions, updates,
-            and personalized feedback throughout your initiation;
-            not 24/7 live access.
-          </span>
-        </div>
-      </div>
-
-      <div class="stack-row">
-        <div class="check">✦</div>
-        <div>
-          <b>Integration + Next-Era Roadmap</b>
-          <span>
-            Reflect on your real-world expression,
-            refine what works, and map the next steps
-            beyond the 30 days.
-          </span>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- TIMELINE -->
-
-<section>
-  <div class="wrap">
-
-    <div class="eyebrow center">The Timeline</div>
-
-    <h2>
-      Thirty days from vision to expression.
-    </h2>
-
-    <div class="steps">
-
-      <div class="step">
-        <div class="eyebrow">Week 01</div>
-        <b>Define the persona</b>
         <p>
-          90-minute session: map your vision, define the look
-          and presence, choose your changes,
-          and record the manifesto.
+          Work through creative blocks,
+          hesitation, and fear of being seen.
         </p>
       </div>
 
-      <div class="step">
-        <div class="eyebrow">Week 02</div>
-        <b>Live the changes</b>
-        <p>
-          Practice showing up through style, movement,
-          and daily decisions.
+      <div class="card">
+        <div class="num">02 / CONFIDENCE</div>
 
-          Use your first follow-up to fine-tune the process.
+        <h3>Develop your self-belief.</h3>
+
+        <p>
+          Explore limiting beliefs and build a self-image
+          that supports your ambitions.
         </p>
       </div>
 
-      <div class="step">
-        <div class="eyebrow">Week 03</div>
-        <b>Make the debut</b>
+      <div class="card">
+        <div class="num">03 / HABITS</div>
+
+        <h3>Redirect your energy.</h3>
+
         <p>
-          Introduce the persona publicly in a meaningful way,
-          supported by your second 30-minute session.
+          Change unwanted habits that interfere
+          with your creative pursuits.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="num">04 / IDENTITY</div>
+
+        <h3>Reinvent your persona.</h3>
+
+        <p>
+          Bring your appearance, presence, and personal
+          or professional identity into alignment.
         </p>
       </div>
 
     </div>
 
-    <div class="card" style="margin-top:14px;text-align:center">
-      <div class="eyebrow">Week 04</div>
-      <h3>Integrate</h3>
-      <p>
-        Use your final 30-minute session to reflect
-        on your debut, refine your expression,
-        and plan how to keep showing up.
-      </p>
-    </div>
-
   </div>
 </section>
 
-<!-- IDEAL CLIENT -->
+<!-- PERSONALIZED EXPERIENCES -->
 
 <section>
   <div class="wrap">
 
-    <div class="eyebrow center">The Invitation</div>
+    <div class="eyebrow center">
+      Your Experience
+    </div>
 
     <h2>
-      For people who already
-      <span class="accent">see their next self.</span>
+      One goal.
+      <span class="accent">Your own path.</span>
     </h2>
 
     <p class="intro">
-      You do not need a career in the arts or a perfectly
-      formed brand.
-
-      You do need a vivid sense of the persona you want
-      to express—and a willingness to bring it into the real world.
+      Whether you're addressing one specific barrier
+      or reinventing your entire persona, we'll choose
+      an approach that fits your goals.
     </p>
 
     <div class="grid">
 
       <div class="card">
-        <h3>For you if…</h3>
+
+        <div class="num">
+          Private Session
+        </div>
+
+        <h3>Focused reprogramming</h3>
+
         <p>
-          You can already picture how you want to dress,
-          move, and be seen, but hesitation or habit
-          keeps you from fully expressing it.
+          A single private session focused on a specific
+          belief, creative block, or unwanted habit.
         </p>
+
       </div>
 
       <div class="card">
-        <h3>Not for you if…</h3>
+
+        <div class="num">
+          30-Day Experience
+        </div>
+
+        <h3>
+          The <span class="diamond-word">Rockstar</span>
+          Initiation
+        </h3>
+
         <p>
-          You want someone to choose an identity for you,
-          a done-for-you styling service, guaranteed approval
-          from others, or mental-health treatment.
+          A series of private sessions for a more
+          comprehensive transformation of your identity
+          and expression.
         </p>
-      </div>
 
-    </div>
-  </div>
-</section>
-
-<!-- DISCOVERY CALL PROCESS -->
-
-<section>
-  <div class="wrap">
-
-    <div class="eyebrow center">How To Begin</div>
-
-    <h2>Start with a conversation.</h2>
-
-    <p class="intro">
-      A complimentary discovery call gives us the opportunity
-      to discuss your current professional persona,
-      the identity you envision, and what you want
-      to express through your work.
-    </p>
-
-    <div class="steps">
-
-      <div class="step">
-        <div class="eyebrow">01 / CONNECT</div>
-        <b>Book your call</b>
-        <p>
-          Choose a convenient time for a private conversation.
-        </p>
-      </div>
-
-      <div class="step">
-        <div class="eyebrow">02 / EXPLORE</div>
-        <b>Share your vision</b>
-        <p>
-          Discuss the professional identity you're ready
-          to embody and what's preventing you
-          from expressing it fully.
-        </p>
-      </div>
-
-      <div class="step">
-        <div class="eyebrow">03 / DECIDE</div>
-        <b>Explore the initiation</b>
-        <p>
-          Learn how the private experience works
-          and determine whether we're a good fit.
-        </p>
       </div>
 
     </div>
 
     <p class="micro center" style="margin-top:22px">
-      A discovery call is a conversation to explore mutual fit,
-      not a guarantee of enrollment.
+      All sessions take place privately via Google Meet.
+      We'll discuss the right fit on your discovery call.
     </p>
+
+  </div>
+</section>
+
+<!-- YOUR GUIDE -->
+
+<section>
+  <div class="wrap">
+
+    <div class="eyebrow center">
+      Your Guide
+    </div>
+
+    <h2>
+      I've lived on both sides of
+      <span class="accent">that invisible wall.</span>
+    </h2>
+
+    <div class="guide">
+
+      <p>
+        After earning a degree in biochemistry and spending
+        two years in medical school, I realized I was pursuing
+        a life that didn't fully represent me.
+      </p>
+
+      <p>
+        My introduction to hypnotherapy changed the way
+        I expressed myself and the direction of my life.
+      </p>
+
+      <p>
+        Today, I help creative people explore
+        that same transformation.
+      </p>
+
+      <p>
+        <strong>— Harold The Magi</strong>
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- THE INVITATION -->
+
+<section>
+  <div class="wrap">
+
+    <div class="eyebrow center">
+      The Invitation
+    </div>
+
+    <h2>
+      This is for you
+      <span class="accent">if...</span>
+    </h2>
+
+    <div class="stack">
+
+      <div class="stack-row">
+        <div class="check">✦</div>
+        <b>You're highly creative but hold yourself back.</b>
+      </div>
+
+      <div class="stack-row">
+        <div class="check">✦</div>
+        <b>Your current life or work doesn't fully represent you.</b>
+      </div>
+
+      <div class="stack-row">
+        <div class="check">✦</div>
+        <b>You're tired of repeating patterns that get in your way.</b>
+      </div>
+
+      <div class="stack-row">
+        <div class="check">✦</div>
+        <b>You're excited and ready to make a change.</b>
+      </div>
+
+    </div>
+
+    <p class="intro" style="margin:25px auto 0">
+      You don't need to be an established artist.
+      You just need something within you worth expressing.
+    </p>
+
+  </div>
+</section>
+
+<!-- DISCOVERY CALL -->
+
+<section>
+  <div class="wrap">
+
+    <div class="eyebrow center">
+      How To Begin
+    </div>
+
+    <h2>Let's talk about your next era.</h2>
+
+    <div class="steps">
+
+      <div class="step">
+
+        <div class="eyebrow">01 / CONNECT</div>
+
+        <b>Book your call</b>
+
+        <p>
+          Choose a time for a complimentary conversation.
+        </p>
+
+      </div>
+
+      <div class="step">
+
+        <div class="eyebrow">02 / EXPLORE</div>
+
+        <b>Share your story</b>
+
+        <p>
+          Tell me your goals and what's holding you back.
+        </p>
+
+      </div>
+
+      <div class="step">
+
+        <div class="eyebrow">03 / DECIDE</div>
+
+        <b>Find your path</b>
+
+        <p>
+          If we're a good fit, we'll discuss the
+          experience that suits you.
+        </p>
+
+      </div>
+
+    </div>
 
   </div>
 </section>
@@ -1180,82 +1072,76 @@ footer strong { color: #c7ddd5; }
 <section>
   <div class="wrap">
 
-    <div class="eyebrow center">Questions</div>
+    <div class="eyebrow center">
+      Questions
+    </div>
 
     <h2>Before you begin.</h2>
 
     <div class="faq">
 
       <details>
-        <summary>Do I need to be an artist or performer?</summary>
+
+        <summary>
+          Do I need to be an artist?
+        </summary>
+
         <p>
-          No. Rockstar refers to the bold expression of your
-          chosen persona—not a profession or musical genre.
-          This can show up in how you dress, move,
-          create, work, or socialize.
+          No. This is for creative individuals who want
+          to express themselves more fully in their
+          personal or professional lives.
         </p>
+
       </details>
 
       <details>
-        <summary>What if I already know exactly who I want to be?</summary>
+
+        <summary>
+          Do I need to commit to 30 days?
+        </summary>
+
         <p>
-          That is who this is designed for.
-          You bring your vision; we turn it into a practical
-          aesthetic, presence, daily actions,
-          and a meaningful debut.
+          No. A single session or a longer experience
+          may be appropriate. We'll discuss your goals first.
         </p>
+
       </details>
 
       <details>
-        <summary>What if my persona changes?</summary>
+
+        <summary>
+          Are sessions online?
+        </summary>
+
         <p>
-          You can refine your persona name, style,
-          and expression as you learn what feels true to you.
-          This is intentional exploration,
-          not a permanent label.
+          Yes. Private sessions take place through Google Meet.
         </p>
+
       </details>
 
       <details>
-        <summary>Is this hypnotherapy?</summary>
+
+        <summary>
+          Is this mental health treatment?
+        </summary>
+
         <p>
-          The experience incorporates principles from
-          hypnotherapy through personalized affirmations,
-          guided visualization, and creative mental rehearsal.
-
-          It is not clinical hypnotherapy, psychotherapy,
-          or treatment for a mental health condition.
-
-          If you have a mental health condition,
-          seek care from a qualified healthcare professional.
+          These services focus on personal development and
+          creative expression. They are not a substitute for
+          medical care, psychotherapy, or addiction treatment.
         </p>
-      </details>
 
-      <details>
-        <summary>What happens after I book?</summary>
-        <p>
-          We'll discuss your goals, the persona you want
-          to embody, and whether the Rockstar Initiation
-          is appropriate for your needs.
-        </p>
-      </details>
-
-      <details>
-        <summary>Is enrollment guaranteed?</summary>
-        <p>
-          No. A discovery call is an opportunity to discuss
-          your goals and determine whether working together
-          is a good fit.
-        </p>
       </details>
 
     </div>
+
   </div>
 </section>
 
 <!-- FINAL CTA -->
 
 <div class="end" id="application">
+
   <div class="wrap">
 
     <div class="sigil">
@@ -1263,20 +1149,16 @@ footer strong { color: #c7ddd5; }
     </div>
 
     <div class="eyebrow">
-      Your next era is waiting
+      Your Next Era Is Waiting
     </div>
 
     <h2>
-      Your persona is already in your mind.
-      <span class="accent">Bring it into the world.</span>
+      You're a star.<br>
+      <span class="accent">You know you are.</span>
     </h2>
 
     <p class="intro">
-      Stop postponing the way you want to look,
-      move, and express yourself.
-
-      Explore the 30-day experience in a complimentary
-      discovery call.
+      It's time to stop keeping that a secret from the world.
     </p>
 
     <a class="cta" data-apply href="#">
@@ -1284,30 +1166,33 @@ footer strong { color: #c7ddd5; }
     </a>
 
     <p class="micro">
-      Complimentary discovery call · Private mentorship by mutual fit
+      Complimentary · Private · By mutual fit
     </p>
 
   </div>
+
 </div>
 
 </main>
 
 <footer>
+
   <strong>
     <span class="rockstar-star"></span>
-    THE ROCKSTAR INITIATION
+    <span class="diamond-word">ROCKSTAR</span>
     <span class="rockstar-star"></span>
   </strong>
 
   <br>
 
-  Persona • Presence • Physical Expression • Your Next Era
+  Creativity • Identity • Expression
 
   <br>
 
   <span style="display:inline-block;margin-top:8px">
-    © <span id="year"></span> The Rockstar Initiation
+    © <span id="year"></span> Harold The Magi
   </span>
+
 </footer>
 
 <script>
