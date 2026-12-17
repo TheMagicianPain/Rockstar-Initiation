@@ -4,319 +4,86 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#070b0d">
-<title>Rockstar — Stop Imagining. Start Expressing.</title>
+<title>Rockstar</title>
 
 <style>
 :root {
   --bg: #070b0d;
-  --panel: #10191b;
-  --panel2: #0d1315;
-  --text: #f4f5f1;
-  --muted: #a6b2b0;
   --teal: #0d9488;
   --bright: #17bfa9;
-  --border: #25403e;
   --gold: #D4AF37;
+  --star: polygon(
+    50% 1%,57.27% 32.45%,
+    84.65% 15.35%,67.55% 42.73%,
+    99% 50%,67.55% 57.27%,
+    84.65% 84.65%,57.27% 67.55%,
+    50% 99%,42.73% 67.55%,
+    15.35% 84.65%,32.45% 57.27%,
+    1% 50%,32.45% 42.73%,
+    15.35% 15.35%,42.73% 32.45%
+  );
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   margin: 0;
   background: var(--bg);
-  color: var(--text);
+  color: #f4f5f1;
   font: 16px/1.65 Inter, ui-sans-serif, system-ui, sans-serif;
 }
 
-body::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 860px;
-  pointer-events: none;
+[hidden] {
+  display: none !important;
+}
+
+.screen {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 20px;
   background: radial-gradient(
-    ellipse at 50% 15%,
+    ellipse at 50% 30%,
     #0d948823,
     transparent 63%
   );
 }
 
-a { color: inherit; }
-
-.wrap {
-  width: min(100% - 40px, 940px);
-  margin: auto;
-}
-
-.top {
-  height: 76px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-bottom: 1px solid #ffffff12;
-  position: relative;
-  z-index: 1;
-}
-
-.brand {
-  font-size: 12px;
-  letter-spacing: .34em;
-  font-weight: 800;
-  color: #d6f6ed;
-  text-align: center;
-}
-
-.hero {
-  text-align: center;
-  padding: 100px 0 70px;
-  position: relative;
-}
-
-.eyebrow {
-  color: var(--bright);
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: .29em;
-  text-transform: uppercase;
-}
-
-.sigil {
-  margin-bottom: 22px;
-  display: flex;
-  justify-content: center;
-}
-
-/* ROCKSTAR SIGIL */
-
-.rockstar-star {
-  display: inline-block;
-  width: 1em;
-  height: 1em;
-  background: var(--gold);
-  clip-path: polygon(
-    50% 1%, 57.27% 32.45%,
-    84.65% 15.35%, 67.55% 42.73%,
-    99% 50%, 67.55% 57.27%,
-    84.65% 84.65%, 57.27% 67.55%,
-    50% 99%, 42.73% 67.55%,
-    15.35% 84.65%, 32.45% 57.27%,
-    1% 50%, 32.45% 42.73%,
-    15.35% 15.35%, 42.73% 32.45%
-  );
-  vertical-align: -.12em;
-  flex-shrink: 0;
-}
-
-.sigil .rockstar-star {
-  width: 48px;
-  height: 48px;
-}
-
-.brand .rockstar-star {
-  width: 12px;
-  height: 12px;
-  vertical-align: 0;
-}
-
-/* DIAMOND-ENCRUSTED GOLD */
-
-@keyframes diamondGlint {
-  0% {
-    background-position:
-      0% 0%, 20% 10%, 100% 30%, 0% 50%;
-  }
-  50% {
-    background-position:
-      100% 85%, 80% 90%, 0% 65%, 100% 50%;
-  }
-  100% {
-    background-position:
-      0% 0%, 20% 10%, 100% 30%, 0% 50%;
-  }
-}
-
-.rockstar-star,
-.diamond-word {
-  background-color: #d4af37;
-  background-image:
-    radial-gradient(
-      circle at center,
-      rgba(255,255,255,1) 0 1px,
-      rgba(255,255,255,.7) 1.2px,
-      transparent 2.5px
-    ),
-    radial-gradient(
-      circle at center,
-      #fff 0 .7px,
-      #dff7ff 1px,
-      transparent 2px
-    ),
-    repeating-conic-gradient(
-      from 22deg at 50% 50%,
-      #f9f5da 0deg 16deg,
-      #aa7c1f 19deg 31deg,
-      #fffce9 35deg 42deg,
-      #d1a43d 45deg 60deg
-    ),
-    linear-gradient(
-      115deg,
-      #8d6419,
-      #fff2a0 24%,
-      #fff 33%,
-      #b78522 46%,
-      #f9df78 70%,
-      #926a22
-    );
-
-  background-size:
-    19px 23px,
-    31px 29px,
-    9px 9px,
-    220% 100%;
-
-  animation: diamondGlint 9s ease-in-out infinite;
-}
-
-.diamond-word {
-  color: transparent;
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.rockstar-star {
-  filter: drop-shadow(0 0 3px #e9cb76a0);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .rockstar-star,
-  .diamond-word {
-    animation: none;
-  }
-}
-
-/* TYPOGRAPHY */
-
-h1, h2, h3 {
-  font-family: Georgia, "Times New Roman", serif;
-  font-weight: 500;
-}
-
-.hero h1 {
-  font-size: clamp(51px, 9vw, 100px);
-  letter-spacing: -.065em;
-  line-height: .99;
-  margin: 18px auto 22px;
-  max-width: 1000px;
-}
-
-.hero h1 em {
-  font-style: normal;
-  color: var(--bright);
-}
-
-.lead {
-  font-size: clamp(18px, 2.5vw, 23px);
-  line-height: 1.5;
-  max-width: 700px;
-  margin: 0 auto 19px;
-  color: #e4ebe7;
-}
-
-.sub {
-  color: var(--muted);
-  max-width: 690px;
-  margin: 0 auto 32px;
-}
-
-.accent { color: var(--bright); }
-
-/* BUTTONS */
-
-.cta {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  min-height: 60px;
-  padding: 16px 34px;
-  background: linear-gradient(
-    110deg,
-    var(--teal),
-    var(--bright)
-  );
-  border: 1px solid #4be0c4;
-  color: #041613;
-  text-decoration: none;
-  font-size: 12px;
-  font-weight: 900;
-  letter-spacing: .15em;
-  text-transform: uppercase;
-  box-shadow: 0 0 30px #0d94882c;
-  transition: transform .2s, box-shadow .2s;
-}
-
-.cta:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 0 40px #17bfa944;
-}
-
-.micro {
-  font-size: 12px;
-  color: #8c9e9a;
-  margin-top: 14px;
-}
-
-/* VIDEO TITLE */
-
-.video-title {
-  max-width: 820px;
-  margin: 50px auto 14px;
-  font-size: clamp(22px, 3.3vw, 36px);
-  line-height: 1.2;
-}
-
 /* VIDEO */
 
 .video {
+  position: relative;
   aspect-ratio: 16 / 9;
   width: min(100%, 820px);
-  margin: 50px auto 0;
-  border: 1px solid #39625a;
   background: #091012;
-  position: relative;
+  border: 1px solid #39625a;
   box-shadow: 0 18px 70px #0009;
 }
 
 .video iframe {
+  position: absolute;
+  inset: 0;
   display: block;
   width: 100%;
   height: 100%;
   border: 0;
-  position: absolute;
-  inset: 0;
 }
 
 .video::before,
 .video::after {
   content: "";
   position: absolute;
-  background: var(--gold);
   width: 18px;
   height: 18px;
-  clip-path: polygon(
-    50% 1%, 57.27% 32.45%,
-    84.65% 15.35%, 67.55% 42.73%,
-    99% 50%, 67.55% 57.27%,
-    84.65% 84.65%, 57.27% 67.55%,
-    50% 99%, 42.73% 67.55%,
-    15.35% 84.65%, 32.45% 57.27%,
-    1% 50%, 32.45% 42.73%,
-    15.35% 15.35%, 42.73% 32.45%
-  );
+  background: var(--gold);
+  clip-path: var(--star);
   z-index: 1;
   pointer-events: none;
 }
@@ -331,933 +98,169 @@ h1, h2, h3 {
   right: 24px;
 }
 
-/* CONTINUE ARROW */
+/* GOLD DOWNWARD ARROW */
 
 .next-arrow {
-  margin: 32px auto 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+  display: grid;
+  place-items: center;
   width: 84px;
+  height: 72px;
+  margin: 24px auto 0;
+  border: 0;
+  padding: 0;
+  background: transparent;
   color: var(--gold);
-  text-decoration: none;
-  transition: transform .2s, opacity .2s;
-  opacity: .9;
-}
-
-.next-arrow span {
   font-size: 47px;
-  line-height: 1.1;
-}
-
-.next-arrow small {
-  font-size: 10px;
-  letter-spacing: .24em;
-  text-transform: uppercase;
+  line-height: 1;
+  cursor: pointer;
+  transition: transform .2s;
 }
 
 .next-arrow:hover {
   transform: translateY(5px);
-  opacity: 1;
 }
 
-.first-apply {
-  text-align: center;
-  margin: 0 auto 70px;
-}
+/* DISCOVERY CALL BUTTON */
 
-/* SECTIONS */
-
-section {
-  padding: 85px 0;
-  border-top: 1px solid #ffffff12;
-}
-
-section h2 {
-  text-align: center;
-  font-size: clamp(34px, 5.5vw, 58px);
-  line-height: 1.13;
-  letter-spacing: -.035em;
-  margin: 12px auto 20px;
-  max-width: 780px;
-}
-
-section .intro {
-  text-align: center;
-  max-width: 690px;
-  margin: 0 auto 45px;
-  color: var(--muted);
-}
-
-.center { text-align: center; }
-
-/* CARDS */
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 14px;
-}
-
-.card {
-  border: 1px solid var(--border);
-  background: linear-gradient(140deg, #132022, #0a1012);
-  padding: 29px;
-}
-
-.card .num {
-  font-size: 11px;
-  letter-spacing: .2em;
-  color: var(--bright);
-  font-weight: 800;
-}
-
-.card h3 {
-  font-size: 28px;
-  margin: 8px 0 9px;
-}
-
-.card p {
-  margin: 0;
-  color: #b6c3bf;
-  font-size: 15px;
-}
-
-.statement {
-  max-width: 800px;
-  margin: 0 auto;
-  text-align: center;
-  font-family: Georgia, serif;
-  font-size: clamp(24px, 4vw, 39px);
-  line-height: 1.4;
-}
-
-.statement em {
-  color: var(--bright);
-  font-style: normal;
-}
-
-/* STAGES */
-
-.stages {
-  display: grid;
-  gap: 12px;
-}
-
-.stage {
-  display: grid;
-  grid-template-columns: 75px 1fr;
-  gap: 18px;
-  border: 1px solid var(--border);
-  padding: 24px;
-  background: var(--panel2);
-}
-
-.roman {
-  font-family: Georgia, serif;
-  font-size: 33px;
-  color: var(--bright);
-}
-
-.stage h3 {
-  font-size: 27px;
-  margin: 0 0 5px;
-}
-
-.stage p {
-  margin: 0;
-  color: var(--muted);
-}
-
-.tag {
-  display: inline-block;
-  margin-top: 12px;
-  font-size: 11px;
-  letter-spacing: .09em;
-  color: var(--gold);
-  text-transform: uppercase;
-}
-
-/* INVITATION */
-
-.stack {
-  border: 1px solid #416b63;
-  background: linear-gradient(180deg, #142624, #0a1011);
-  padding: clamp(24px, 5vw, 55px);
-  max-width: 800px;
-  margin: auto;
-}
-
-.stack-row {
-  display: flex;
-  gap: 15px;
-  align-items: flex-start;
-  padding: 15px 0;
-  border-bottom: 1px solid #ffffff17;
-}
-
-.stack-row:last-child {
-  border-bottom: 0;
-}
-
-.check {
-  color: var(--bright);
-  font-weight: 900;
-}
-
-.stack-row b { display: block; }
-
-.stack-row span {
-  font-size: 13px;
-  color: var(--muted);
-}
-
-.pill {
-  border: 1px solid #47675e;
-  display: inline-block;
-  padding: 8px 17px;
-  color: var(--gold);
-  font-size: 11px;
-  letter-spacing: .17em;
-  text-transform: uppercase;
-  margin-bottom: 16px;
-}
-
-/* YOUR GUIDE */
-
-.guide {
-  max-width: 690px;
-  margin: auto;
-  color: var(--muted);
-  text-align: center;
-}
-
-.guide strong {
-  color: var(--gold);
-}
-
-/* DISCOVERY CALL */
-
-.steps {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
-}
-
-.step {
-  padding: 26px;
-  border: 1px solid var(--border);
-  background: #0f191a;
-}
-
-.step b {
-  font-family: Georgia, serif;
-  font-size: 24px;
-}
-
-.step p {
-  color: var(--muted);
-  font-size: 14px;
-}
-
-/* FAQ */
-
-.faq {
-  max-width: 800px;
-  margin: auto;
-}
-
-details {
-  border-bottom: 1px solid var(--border);
-  padding: 19px 0;
-}
-
-summary {
-  cursor: pointer;
-  font-weight: 650;
-  list-style: none;
-  display: flex;
-  justify-content: space-between;
-  gap: 15px;
-}
-
-summary::after {
-  content: "+";
-  color: var(--bright);
-}
-
-details[open] summary::after {
-  content: "−";
-}
-
-details p {
-  color: var(--muted);
-  margin: 10px 0 0;
-}
-
-/* FINAL CTA */
-
-.end {
-  text-align: center;
-  padding: 105px 0;
-  background: radial-gradient(
-    ellipse at center,
-    #0d948820,
-    transparent 65%
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60px;
+  padding: 16px 34px;
+  background: linear-gradient(
+    110deg,
+    var(--teal),
+    var(--bright)
   );
-}
-
-.end h2 {
-  font-size: clamp(42px, 7vw, 76px);
-  line-height: 1.04;
-  letter-spacing: -.04em;
-  margin: 16px auto 24px;
-}
-
-.end .intro {
-  max-width: 650px;
-  margin: 0 auto 30px;
-  color: var(--muted);
-}
-
-/* FOOTER */
-
-footer {
+  border: 1px solid #4be0c4;
+  color: #041613;
   text-align: center;
-  padding: 35px 15px;
-  border-top: 1px solid #ffffff12;
-  color: #83938e;
+  text-decoration: none;
   font-size: 12px;
+  font-weight: 900;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  box-shadow: 0 0 30px #0d94882c;
+  transition: transform .2s, box-shadow .2s;
 }
 
-footer strong { color: #c7ddd5; }
+.cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 40px #17bfa944;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 5px;
+}
 
 /* MOBILE */
 
 @media (max-width: 650px) {
-  .hero {
-    padding: 65px 0 55px;
+  .screen {
+    padding: 24px 15px;
   }
 
-  .grid,
-  .steps {
-    grid-template-columns: 1fr;
+  .video::before,
+  .video::after {
+    width: 12px;
+    height: 12px;
   }
 
-  .stage {
-    grid-template-columns: 45px 1fr;
-    gap: 10px;
-    padding: 18px;
+  .video::before {
+    top: 12px;
+    left: 12px;
   }
 
-  .roman { font-size: 24px; }
-  .stage h3 { font-size: 23px; }
-
-  .video {
-    margin-top: 32px;
-  }
-
-  .wrap {
-    width: min(100% - 30px, 940px);
-  }
-
-  section {
-    padding: 65px 0;
+  .video::after {
+    bottom: 12px;
+    right: 12px;
   }
 
   .cta {
-    width: 100%;
-    padding: 15px;
+    width: min(100%, 360px);
   }
 }
 
-.video-title + .video {
-  margin-top: 0;
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .next-arrow,
+  .cta {
+    transition: none;
+  }
 }
 </style>
 </head>
 
 <body>
 
-<header class="top">
-  <div class="brand">
-    <span class="rockstar-star"></span>
-    <span class="diamond-word">ROCKSTAR</span>
-    <span class="rockstar-star"></span>
-  </div>
-</header>
-
 <main>
-
-<!-- HERO -->
-
-<div class="wrap hero">
-
-  <div class="sigil">
-    <span class="rockstar-star"></span>
-  </div>
-
-  <div class="eyebrow">
-    Subconscious reprogramming for creative individuals
-  </div>
-
-  <h1>
-    Stop Imagining.<br>
-    <em>Start Expressing.</em>
-  </h1>
-
-  <p class="lead">
-    You know you have something unique to share with the world.
-    So why do you keep getting in your own way?
-  </p>
-
-  <p class="sub">
-    Break through the subconscious barriers between
-    who you are and what you express.
-  </p>
-
-  <!-- VSL TITLE -->
-
-  <h2 class="video-title">
-    By the time you finish this video,
-    <span class="accent">your most authentic timeline will have begun.</span>
-  </h2>
 
   <!-- VSL -->
 
-  <div class="video">
-    <iframe
-      src="https://www.youtube-nocookie.com/embed/cxJFFAkcXx8"
-      title="Rockstar — Video Presentation"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      referrerpolicy="strict-origin-when-cross-origin"
-      loading="lazy"
-      allowfullscreen>
-    </iframe>
-  </div>
+  <section class="screen" aria-label="Video presentation">
 
-  <a class="next-arrow" href="#turning-point">
-    <span>↓</span>
-    <small>Continue</small>
-  </a>
+    <div class="video">
 
-</div>
-
-<!-- THE PROBLEM -->
-
-<section id="turning-point">
-  <div class="wrap">
-
-    <div class="first-apply">
-      <a class="cta" data-apply href="#">
-        Book a Discovery Call ↗
-      </a>
-
-      <p class="micro">
-        Complimentary · Private · Personalized
-      </p>
-    </div>
-
-    <div class="eyebrow center">
-      The Invisible Wall
-    </div>
-
-    <h2>
-      You have the vision.<br>
-      <span class="accent">
-        Something keeps stopping you.
-      </span>
-    </h2>
-
-    <p class="intro">
-      You know what you want to create and who you want to be.
-      But when it's time to express yourself, you hold back.
-    </p>
-
-    <div class="grid">
-
-      <div class="card">
-        <div class="num">01 / CREATIVE INHIBITION</div>
-        <h3>You imagine more than you create.</h3>
-        <p>
-          Your best ideas remain unfinished
-          or never leave your mind.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="num">02 / SELF-CENSORSHIP</div>
-        <h3>You filter yourself.</h3>
-        <p>
-          You second-guess your style, ideas, and personality
-          because of what others might think.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="num">03 / SELF-SABOTAGE</div>
-        <h3>You repeat the same patterns.</h3>
-        <p>
-          Unwanted habits and distractions consume energy
-          you want to put into creating.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="num">04 / MISALIGNMENT</div>
-        <h3>Your work doesn't feel like you.</h3>
-        <p>
-          Your career, portfolio, or public persona
-          fails to reflect who you really are.
-        </p>
-      </div>
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/KhrwMzoFMn8"
+        title="Rockstar — Video Presentation"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
 
     </div>
 
-    <p class="statement" style="margin-top:45px">
-      Every time you filter yourself, you risk missing the
-      people and opportunities that would resonate with
-      <em>the real you.</em>
-    </p>
+    <button
+      class="next-arrow"
+      type="button"
+      id="reveal"
+      aria-label="Continue to discovery call"
+      aria-controls="discovery"
+      aria-expanded="false">
 
-  </div>
-</section>
+      <span aria-hidden="true">↓</span>
 
-<!-- THE MECHANISM -->
+    </button>
 
-<section>
-  <div class="wrap">
+  </section>
 
-    <div class="eyebrow center">
-      The Real Problem
-    </div>
+  <!-- HIDDEN DISCOVERY CALL SECTION -->
 
-    <h2>
-      What if you didn't need
-      <span class="accent">more discipline?</span>
-    </h2>
+  <section
+    class="screen"
+    id="discovery"
+    aria-label="Discovery call"
+    hidden>
 
-    <p class="intro">
-      Your conscious ambitions can conflict with subconscious
-      beliefs, habits, and conditioning.
+    <a
+      class="cta"
+      id="book"
+      href="https://calendly.com/naturopathpain/i-am-method-discovery-call">
 
-      Through hypnosis and guided subconscious reprogramming,
-      we work with those patterns directly.
-    </p>
+      Book a Discovery Call
 
-    <p class="statement">
-      The goal isn't to force yourself to create.
-      It's to make creating feel
-      <em>natural again.</em>
-    </p>
-
-  </div>
-</section>
-
-<!-- WHAT WE CAN WORK ON -->
-
-<section>
-  <div class="wrap">
-
-    <div class="eyebrow center">
-      The Transformation
-    </div>
-
-    <h2>
-      Change the program.<br>
-      <span class="accent">Change the expression.</span>
-    </h2>
-
-    <div class="grid">
-
-      <div class="card">
-        <div class="num">01 / CREATIVITY</div>
-        <h3>Liberate your creativity.</h3>
-        <p>
-          Work through creative blocks,
-          hesitation, and fear of being seen.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="num">02 / CONFIDENCE</div>
-        <h3>Develop your self-belief.</h3>
-        <p>
-          Explore limiting beliefs and build a self-image
-          that supports your ambitions.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="num">03 / HABITS</div>
-        <h3>Redirect your energy.</h3>
-        <p>
-          Change unwanted habits that interfere
-          with your creative pursuits.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="num">04 / IDENTITY</div>
-        <h3>Reinvent your persona.</h3>
-        <p>
-          Bring your appearance, presence, and personal
-          or professional identity into alignment.
-        </p>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-<!-- PERSONALIZED EXPERIENCES -->
-
-<section>
-  <div class="wrap">
-
-    <div class="eyebrow center">
-      Your Experience
-    </div>
-
-    <h2>
-      One goal.
-      <span class="accent">Your own path.</span>
-    </h2>
-
-    <p class="intro">
-      Whether you're addressing one specific barrier
-      or reinventing your entire persona, we'll choose
-      an approach that fits your goals.
-    </p>
-
-    <div class="grid">
-
-      <div class="card">
-
-        <div class="num">
-          PRIVATE SESSION
-        </div>
-
-        <h3>Focused reprogramming</h3>
-
-        <p>
-          A single private session focused on a specific
-          belief, creative block, or unwanted habit.
-        </p>
-
-      </div>
-
-      <div class="card">
-
-        <div class="num">
-          30-DAY EXPERIENCE
-        </div>
-
-        <h3>
-          The <span class="diamond-word">Rockstar</span>
-          Initiation
-        </h3>
-
-        <p>
-          A series of private sessions for a more
-          comprehensive transformation of your identity
-          and expression.
-        </p>
-
-      </div>
-
-    </div>
-
-    <p class="micro center" style="margin-top:22px">
-      All sessions take place privately via Google Meet.
-      We'll discuss the right fit on your discovery call.
-    </p>
-
-  </div>
-</section>
-
-<!-- YOUR GUIDE -->
-
-<section>
-  <div class="wrap">
-
-    <div class="eyebrow center">
-      Your Guide
-    </div>
-
-    <h2>
-      I've lived on both sides of
-      <span class="accent">that invisible wall.</span>
-    </h2>
-
-    <div class="guide">
-
-      <p>
-        After earning a degree in biochemistry and spending
-        two years in medical school, I realized I was pursuing
-        a life that didn't fully represent me.
-      </p>
-
-      <p>
-        My introduction to hypnotherapy changed the way
-        I expressed myself and the direction of my life.
-      </p>
-
-      <p>
-        Today, I help creative people explore
-        that same transformation.
-      </p>
-
-      <p>
-        <strong>— Harold The Magi</strong>
-      </p>
-
-    </div>
-
-  </div>
-</section>
-
-<!-- THE INVITATION -->
-
-<section>
-  <div class="wrap">
-
-    <div class="eyebrow center">
-      The Invitation
-    </div>
-
-    <h2>
-      This is for you
-      <span class="accent">if...</span>
-    </h2>
-
-    <div class="stack">
-
-      <div class="stack-row">
-        <div class="check">✦</div>
-        <b>You're highly creative but hold yourself back.</b>
-      </div>
-
-      <div class="stack-row">
-        <div class="check">✦</div>
-        <b>Your current life or work doesn't fully represent you.</b>
-      </div>
-
-      <div class="stack-row">
-        <div class="check">✦</div>
-        <b>You're tired of repeating patterns that get in your way.</b>
-      </div>
-
-      <div class="stack-row">
-        <div class="check">✦</div>
-        <b>You're excited and ready to make a change.</b>
-      </div>
-
-    </div>
-
-    <p class="intro" style="margin:25px auto 0">
-      You don't need to be an established artist.
-      You just need something within you worth expressing.
-    </p>
-
-  </div>
-</section>
-
-<!-- DISCOVERY CALL -->
-
-<section>
-  <div class="wrap">
-
-    <div class="eyebrow center">
-      How To Begin
-    </div>
-
-    <h2>Let's talk about your next era.</h2>
-
-    <div class="steps">
-
-      <div class="step">
-
-        <div class="eyebrow">01 / CONNECT</div>
-
-        <b>Book your call</b>
-
-        <p>
-          Choose a time for a complimentary conversation.
-        </p>
-
-      </div>
-
-      <div class="step">
-
-        <div class="eyebrow">02 / EXPLORE</div>
-
-        <b>Share your story</b>
-
-        <p>
-          Tell me your goals and what's holding you back.
-        </p>
-
-      </div>
-
-      <div class="step">
-
-        <div class="eyebrow">03 / DECIDE</div>
-
-        <b>Find your path</b>
-
-        <p>
-          If we're a good fit, we'll discuss the
-          experience that suits you.
-        </p>
-
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-<!-- FAQ -->
-
-<section>
-  <div class="wrap">
-
-    <div class="eyebrow center">
-      Questions
-    </div>
-
-    <h2>Before you begin.</h2>
-
-    <div class="faq">
-
-      <details>
-
-        <summary>
-          Do I need to be an artist?
-        </summary>
-
-        <p>
-          No. This is for creative individuals who want
-          to express themselves more fully in their
-          personal or professional lives.
-        </p>
-
-      </details>
-
-      <details>
-
-        <summary>
-          Do I need to commit to 30 days?
-        </summary>
-
-        <p>
-          No. A single session or a longer experience
-          may be appropriate. We'll discuss your goals first.
-        </p>
-
-      </details>
-
-      <details>
-
-        <summary>
-          Are sessions online?
-        </summary>
-
-        <p>
-          Yes. Private sessions take place through Google Meet.
-        </p>
-
-      </details>
-
-      <details>
-
-        <summary>
-          Is this mental health treatment?
-        </summary>
-
-        <p>
-          These services focus on personal development and
-          creative expression. They are not a substitute for
-          medical care, psychotherapy, or addiction treatment.
-        </p>
-
-      </details>
-
-    </div>
-
-  </div>
-</section>
-
-<!-- FINAL CTA -->
-
-<div class="end" id="application">
-
-  <div class="wrap">
-
-    <div class="sigil">
-      <span class="rockstar-star"></span>
-    </div>
-
-    <div class="eyebrow">
-      Your Next Era Is Waiting
-    </div>
-
-    <h2>
-      You're a star.<br>
-      <span class="accent">You know you are.</span>
-    </h2>
-
-    <p class="intro">
-      It's time to stop keeping that a secret from the world.
-    </p>
-
-    <a class="cta" data-apply href="#">
-      Book a Discovery Call ↗
     </a>
 
-    <p class="micro">
-      Complimentary · Private · By mutual fit
-    </p>
-
-  </div>
-
-</div>
+  </section>
 
 </main>
 
-<footer>
-
-  <strong>
-    <span class="rockstar-star"></span>
-    <span class="diamond-word">ROCKSTAR</span>
-    <span class="rockstar-star"></span>
-  </strong>
-
-  <br>
-
-  Creativity • Identity • Expression
-
-  <br>
-
-  <span style="display:inline-block;margin-top:8px">
-    © <span id="year"></span> Harold The Magi
-  </span>
-
-</footer>
-
 <script>
-const DISCOVERY_CALL_URL =
-  "https://calendly.com/naturopathpain/i-am-method-discovery-call";
+const arrow = document.getElementById("reveal");
+const discovery = document.getElementById("discovery");
+const book = document.getElementById("book");
 
-document.getElementById("year").textContent =
-  new Date().getFullYear();
-
-document.querySelectorAll("[data-apply]").forEach(link => {
-  link.href = DISCOVERY_CALL_URL;
-  link.target = "_self";
+arrow.addEventListener("click", () => {
+  discovery.hidden = false;
+  arrow.setAttribute("aria-expanded", "true");
+  book.focus({ preventScroll: true });
+  discovery.scrollIntoView({ block: "start" });
 });
 </script>
 
