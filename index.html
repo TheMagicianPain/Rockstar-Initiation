@@ -14,7 +14,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#070b0d">
-<title>Rockstar</title>
+<title>Rockstar — Become a Category of One</title>
 
 <style>
 :root {
@@ -51,6 +51,8 @@ body {
   display: none !important;
 }
 
+/* LAYOUT */
+
 .screen {
   min-height: 100vh;
   min-height: 100svh;
@@ -66,12 +68,65 @@ body {
   );
 }
 
-/* VIDEO TITLE */
+.section {
+  padding: clamp(44px, 7vw, 80px) 20px;
+  text-align: center;
+  border-top: 1px solid #25403e;
+}
+
+/* TYPOGRAPHY */
+
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  text-align: center;
+  line-height: 1.15;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
 
 h1 {
-  margin: 0 0 20px;
+  margin: 0 0 14px;
+  font-size: clamp(36px, 6vw, 72px);
+  letter-spacing: -.045em;
+}
+
+h2 {
+  margin: 0 0 16px;
+  font-size: clamp(32px, 5vw, 56px);
+  letter-spacing: -.035em;
+}
+
+h3 {
+  margin: 0 0 16px;
+  font-size: clamp(22px, 3vw, 30px);
+}
+
+.accent {
+  color: var(--bright);
+}
+
+.lead {
+  max-width: 690px;
+  margin: 0 auto 28px;
+  color: #c0cfca;
+  font-size: clamp(16px, 2vw, 20px);
   text-align: center;
-  font: 500 clamp(28px, 4vw, 44px)/1.15 Georgia, "Times New Roman", serif;
+}
+
+.micro {
+  margin: 14px 0 0;
+  color: #a6b2b0;
+  font-size: 13px;
+  text-align: center;
 }
 
 /* VIDEO */
@@ -173,6 +228,63 @@ h1 {
   outline-offset: 5px;
 }
 
+/* BENEFITS */
+
+.benefits {
+  list-style: none;
+  max-width: 680px;
+  padding: 0;
+  margin: 30px auto 0;
+  text-align: left;
+}
+
+.benefits li {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  padding: 16px 0;
+  border-bottom: 1px solid #25403e;
+  color: #c0cfca;
+  font-size: clamp(16px, 2vw, 19px);
+}
+
+.benefits li:last-child {
+  border-bottom: 0;
+}
+
+.benefits li::before {
+  content: "✦";
+  color: var(--gold);
+  flex-shrink: 0;
+}
+
+/* FULL SESSION RECORDINGS */
+
+.proof {
+  padding: 72px 20px 96px;
+  text-align: center;
+  border-top: 1px solid #25403e;
+}
+
+.session {
+  max-width: 820px;
+  margin: 0 auto 48px;
+}
+
+.proof .video {
+  margin: auto;
+}
+
+/* FINAL DISCOVERY CALL */
+
+.final-call {
+  background: radial-gradient(
+    ellipse at 50% 50%,
+    #0d948823,
+    transparent 70%
+  );
+}
+
 /* MOBILE */
 
 @media (max-width: 650px) {
@@ -218,11 +330,21 @@ h1 {
 
 <main>
 
-  <!-- VSL -->
+  <!-- MAIN VSL -->
 
   <section class="screen" aria-label="Video presentation">
 
-    <h1>Watch this video.</h1>
+    <p class="eyebrow">
+      Hypnosis for successful creatives
+    </p>
+
+    <h1>
+      Become a <span class="accent">category of one.</span>
+    </h1>
+
+    <p class="lead">
+      more influence. more money. more security. more fulfillment.
+    </p>
 
     <div class="video">
 
@@ -241,7 +363,7 @@ h1 {
       type="button"
       id="reveal"
       aria-label="Continue to discovery call"
-      aria-controls="discovery"
+      aria-controls="details"
       aria-expanded="false">
 
       <span aria-hidden="true">↓</span>
@@ -250,34 +372,201 @@ h1 {
 
   </section>
 
-  <!-- HIDDEN DISCOVERY CALL SECTION -->
+  <!-- CONTENT REVEALED BY ARROW -->
 
-  <section
-    class="screen"
-    id="discovery"
-    aria-label="Discovery call"
-    hidden>
+  <div id="details" hidden>
 
-    <a
-      class="cta"
-      id="book"
-      href="https://calendly.com/naturopathpain/i-am-method-discovery-call">
+    <!-- YOUR NEXT EVOLUTION -->
 
-      Book a Discovery Call
+    <section
+      class="screen"
+      id="discovery"
+      aria-label="Discovery call">
 
-    </a>
+      <h2>
+        Your <span class="accent">next evolution.</span>
+      </h2>
 
-  </section>
+      <p class="lead">
+        Whether you want to overcome a specific creative
+        barrier or completely reinvent your identity,
+        our work begins with your subconscious mind.
+      </p>
+
+      <p class="lead">
+        Through personalized hypnosis, we work toward
+        the transformation you envision.
+      </p>
+
+      <a
+        class="cta"
+        id="book"
+        href="https://calendly.com/naturopathpain/i-am-method-discovery-call">
+
+        Book a Discovery Call
+
+      </a>
+
+      <p class="micro">
+        Speak directly with Harold The Magi.
+      </p>
+
+    </section>
+
+    <!-- CREATIVE TRANSFORMATION -->
+
+    <section
+      class="section"
+      aria-labelledby="benefits-heading">
+
+      <h2 id="benefits-heading">
+        What becomes <span class="accent">possible?</span>
+      </h2>
+
+      <ul class="benefits">
+
+        <li>
+          Fearlessly embody your creative identity.
+        </li>
+
+        <li>
+          Reinvent yourself without being confined by your past.
+        </li>
+
+        <li>
+          Create work that is unmistakably yours.
+        </li>
+
+        <li>
+          Attract an audience that resonates with your individuality.
+        </li>
+
+      </ul>
+
+    </section>
+
+    <!-- FULL SESSION RECORDINGS -->
+
+    <section
+      id="proof"
+      class="proof"
+      aria-labelledby="proof-heading"
+      hidden>
+
+      <h2 id="proof-heading">
+        Witness the <span class="accent">transformation.</span>
+      </h2>
+
+      <p class="lead">
+        Watch real hypnosis sessions with creative professionals.
+      </p>
+
+      <article
+        class="session"
+        id="broke-session"
+        hidden>
+
+        <h3>
+          Broke Hollywood — Creative Identity &amp; Confidence
+        </h3>
+
+        <div class="video"></div>
+
+      </article>
+
+      <article
+        class="session"
+        id="bones-session"
+        hidden>
+
+        <h3>
+          Bones — Changing an Unwanted Habit
+        </h3>
+
+        <div class="video"></div>
+
+      </article>
+
+    </section>
+
+    <!-- FINAL DISCOVERY CALL -->
+
+    <section
+      class="section final-call"
+      aria-labelledby="final-heading">
+
+      <h2 id="final-heading">
+        Let's talk about <span class="accent">your future.</span>
+      </h2>
+
+      <p class="lead">
+        During your private discovery call, we'll explore
+        your ambitions, what's holding you back,
+        and how hypnosis can be applied to your unique
+        circumstances.
+      </p>
+
+      <a
+        class="cta"
+        href="https://calendly.com/naturopathpain/i-am-method-discovery-call">
+
+        Book a Discovery Call
+
+      </a>
+
+      <p class="micro">
+        Speak directly with Harold The Magi.
+      </p>
+
+    </section>
+
+  </div>
 
 </main>
 
 <script>
 const arrow = document.getElementById("reveal");
+const details = document.getElementById("details");
 const discovery = document.getElementById("discovery");
 const book = document.getElementById("book");
 
+// Add the full-session YouTube video IDs here.
+// Missing recordings remain hidden.
+
+const sessionVideos = {
+  "broke-session": "",
+  "bones-session": ""
+};
+
+const proof = document.getElementById("proof");
+let hasSessions = false;
+
+for (const [sectionId, videoId] of Object.entries(sessionVideos)) {
+
+  if (!/^[A-Za-z0-9_-]{11}$/.test(videoId)) continue;
+
+  const session = document.getElementById(sectionId);
+  const player = document.createElement("iframe");
+
+  player.src =
+    "https://www.youtube-nocookie.com/embed/" + videoId;
+
+  player.title = session.querySelector("h3").textContent;
+  player.loading = "lazy";
+  player.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+  player.referrerPolicy = "strict-origin-when-cross-origin";
+  player.allowFullscreen = true;
+
+  session.querySelector(".video").appendChild(player);
+  session.hidden = false;
+  hasSessions = true;
+}
+
+// Reveal the rest of the landing page.
+
 arrow.addEventListener("click", () => {
-  discovery.hidden = false;
+  details.hidden = false;
+  proof.hidden = !hasSessions;
   arrow.setAttribute("aria-expanded", "true");
   book.focus({ preventScroll: true });
   discovery.scrollIntoView({ block: "start" });
