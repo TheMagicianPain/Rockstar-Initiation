@@ -290,7 +290,9 @@ p:last-child { margin-bottom: 0; }
   outline-offset: 5px;
 }
 
-.final-call { background: #103c32; }
+.final-call {
+  background: #103c32;
+}
 
 .proof {
   padding: clamp(50px, 7vw, 94px) 20px;
@@ -303,7 +305,9 @@ p:last-child { margin-bottom: 0; }
   margin: 0 auto 36px;
 }
 
-.session .video { margin: auto; }
+.session .video {
+  margin: auto;
+}
 
 @media (max-width: 650px) {
   body { font-size: 17px; }
@@ -338,6 +342,7 @@ p:last-child { margin-bottom: 0; }
 <body>
 <main>
 
+  <!-- MAIN VSL -->
   <section class="screen" aria-label="Video presentation">
 
     <p class="eyebrow">Hypnosis for successful creatives</p>
@@ -365,6 +370,7 @@ p:last-child { margin-bottom: 0; }
 
   <div id="details">
 
+    <!-- THE PROBLEM -->
     <section class="section" id="discovery" aria-labelledby="problem-heading">
 
       <h2 id="problem-heading">
@@ -397,6 +403,7 @@ p:last-child { margin-bottom: 0; }
 
     </section>
 
+    <!-- PERSONAL STORY -->
     <section class="section story" aria-labelledby="story-heading">
 
       <p class="eyebrow">My story</p>
@@ -452,6 +459,7 @@ p:last-child { margin-bottom: 0; }
 
     </section>
 
+    <!-- THE METHOD -->
     <section class="section method" aria-labelledby="method-heading">
 
       <h2 id="method-heading">
@@ -490,6 +498,7 @@ p:last-child { margin-bottom: 0; }
 
     </section>
 
+    <!-- BENEFITS -->
     <section class="section benefit-section" aria-labelledby="benefits-heading">
 
       <h2 id="benefits-heading">
@@ -507,6 +516,7 @@ p:last-child { margin-bottom: 0; }
 
     </section>
 
+    <!-- OFFERS -->
     <section class="section" aria-labelledby="offers-heading">
 
       <h2 id="offers-heading">
@@ -550,24 +560,42 @@ p:last-child { margin-bottom: 0; }
 
     </section>
 
-    <section id="proof" class="proof" aria-labelledby="proof-heading" hidden>
+    <!-- PROOF AND TESTIMONIALS -->
+    <section id="proof" class="proof" aria-labelledby="proof-heading">
 
       <h2 id="proof-heading">
         Witness the <span class="accent">transformation.</span>
       </h2>
 
-      <article class="session" id="broke-session" hidden>
-        <h3>Broke Hollywood — Creative Identity &amp; Confidence</h3>
-        <div class="video"></div>
-      </article>
+      <div class="session">
+        <div class="video">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/oB5XnsBfekw"
+            title="Client session and testimonial 1"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
 
-      <article class="session" id="bones-session" hidden>
-        <h3>Bones — Changing an Unwanted Habit</h3>
-        <div class="video"></div>
-      </article>
+      <div class="session">
+        <div class="video">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/VBQryuQUijU"
+            title="Client session and testimonial 2"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
 
     </section>
 
+    <!-- FINAL DISCOVERY CALL -->
     <section class="section final-call" aria-labelledby="final-heading">
 
       <h2 id="final-heading">
@@ -593,36 +621,6 @@ p:last-child { margin-bottom: 0; }
 
   </div>
 </main>
-
-<script>
-const sessionVideos = {
-  "broke-session": "",
-  "bones-session": ""
-};
-
-const proof = document.getElementById("proof");
-let hasSessions = false;
-
-for (const [sectionId, videoId] of Object.entries(sessionVideos)) {
-  if (!/^[A-Za-z0-9_-]{11}$/.test(videoId)) continue;
-
-  const session = document.getElementById(sectionId);
-  const player = document.createElement("iframe");
-
-  player.src = "https://www.youtube-nocookie.com/embed/" + videoId;
-  player.title = session.querySelector("h3").textContent;
-  player.loading = "lazy";
-  player.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
-  player.referrerPolicy = "strict-origin-when-cross-origin";
-  player.allowFullscreen = true;
-
-  session.querySelector(".video").appendChild(player);
-  session.hidden = false;
-  hasSessions = true;
-}
-
-proof.hidden = !hasSessions;
-</script>
 
 </body>
 </html>
